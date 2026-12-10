@@ -3,7 +3,7 @@
  "package": "sarpy",
  "version": "1.0.0",
  "title": "مكتبة sarpy للغة APL",
- "description": "مكتبة sarpy للغة APL. كلمات عربية للغة APL تلف حزمة sarpy.",
+ "description": "معالجة بيانات الرادار الفتحي بأسماء عربية: الصور والتوصيفات.",
  "entry": "sarpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
